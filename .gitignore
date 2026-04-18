@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Local env/secrets
+.env
+.env.*
+
+# Local editor settings
+.vscode/
+
+# OS
+Thumbs.db
+Desktop.ini
+
+# SQLite / local data
+*.db
+*.sqlite
+*.sqlite3
+
