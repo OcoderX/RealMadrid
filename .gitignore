@@ -11,6 +11,7 @@ ENV/
 # Local env/secrets
 .env
 .env.*
+!.env.example
 
 # Local editor settings
 .vscode/
@@ -23,4 +24,3 @@ Desktop.ini
 *.db
 *.sqlite
 *.sqlite3
-
